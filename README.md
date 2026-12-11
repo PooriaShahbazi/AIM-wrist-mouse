@@ -1,4 +1,4 @@
-# A.I.M. — wearable air mouse
+# A.I.M. — Augmented Inertial Mouse
 
 A Bluetooth mouse you wear on the back of your hand. Point to move the cursor,
 tap your thumb against your fingers to click. No dongle or driver needed: it
